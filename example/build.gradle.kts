@@ -95,7 +95,7 @@ kotlin {
 }
 
 dependencies {
-    implementation("io.yolla:yolla-voice-android:0.1.0")
+    implementation("io.yolla:yolla-voice-android:0.2.0")
     implementation(platform(libs.compose.bom))
     implementation(libs.compose.material3)
     implementation(libs.compose.ui.tooling.preview)

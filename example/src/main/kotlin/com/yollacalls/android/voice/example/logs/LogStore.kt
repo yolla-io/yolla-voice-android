@@ -1,5 +1,5 @@
 //
-// Copyright (c) 2026 Yollacalls OÜ
+// Copyright (c) 2026 Yolla Calls International OÜ
 // SPDX-License-Identifier: MIT
 //
 // Part of the Yolla Voice example app; see the LICENSE file in the example's folder.

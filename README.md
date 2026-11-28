@@ -1,7 +1,7 @@
 # Yolla Voice SDK for Android
 
 Outgoing PSTN calls from your Android app through the Yolla voice platform, over SIP on WebSocket and WebRTC.
-Version 0.1.0. The iOS SDK is at [yolla-io/yolla-voice-ios](https://github.com/yolla-io/yolla-voice-ios).
+Version 0.2.0. The iOS SDK is at [yolla-io/yolla-voice-ios](https://github.com/yolla-io/yolla-voice-ios).
 
 The SDK may be used only under a commercial agreement with Yolla Calls; see [LICENSE](LICENSE). The example app in
 [`example/`](example/README.md) is under the MIT License.
@@ -24,7 +24,7 @@ and the SDK to your app module:
 
 ```kotlin
 dependencies {
-    implementation("io.yolla:yolla-voice-android:0.1.0")
+    implementation("io.yolla:yolla-voice-android:0.2.0")
 }
 ```
 
@@ -32,7 +32,8 @@ Its dependencies come from Maven Central with it: WebRTC (`io.github.webrtc-sdk:
 kotlinx-coroutines 1.8.1 and kotlinx-serialization 1.7.3. These are the oldest versions the SDK supports: an app
 with newer ones keeps its own.
 
-Requirements: `minSdk` 26, Java 11 or newer, Kotlin 1.9 or newer (the SDK is built with Kotlin 2.0). The SDK's
+Requirements: `minSdk` 24 (Android 7.0), with no core library desugaring needed; Kotlin 1.9 or newer (the SDK is built
+with Kotlin 2.0). The SDK is Java 11 bytecode, which the Android Gradle Plugin takes whatever the Java level of the app. The SDK's
 manifest adds `RECORD_AUDIO`, `MODIFY_AUDIO_SETTINGS`, `INTERNET` and `ACCESS_NETWORK_STATE` to your app. Its R8 rules
 come inside the AAR: nothing to add to your `proguard-rules.pro`.
 
