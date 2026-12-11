@@ -1,0 +1,118 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.yolla",
+    "module": "yolla-voice-android",
+    "version": "0.3.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.13"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.8.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "yolla-voice-android-0.3.0.aar",
+          "url": "yolla-voice-android-0.3.0.aar",
+          "size": 600092,
+          "sha512": "ad7150631c4480fcf593da9d48a816011c7879c6655aa22faa444e56d213ec8c46f7464cfbba56c347e113a6aa22b781081101ef491a95e11c7293c80d64fdc1",
+          "sha256": "b8dbb424cabca500bb6292cf1c368675ebae124babf47bc9b590da481d072911",
+          "sha1": "f6b9bde88f3a89722c25c86b7b3a96c740ec815c",
+          "md5": "aa041c37de4a494b0e4f9827257c265b"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-android",
+          "version": {
+            "requires": "1.8.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "4.12.0"
+          }
+        },
+        {
+          "group": "io.github.webrtc-sdk",
+          "module": "android",
+          "version": {
+            "requires": "150.7871.04"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.8.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "yolla-voice-android-0.3.0.aar",
+          "url": "yolla-voice-android-0.3.0.aar",
+          "size": 600092,
+          "sha512": "ad7150631c4480fcf593da9d48a816011c7879c6655aa22faa444e56d213ec8c46f7464cfbba56c347e113a6aa22b781081101ef491a95e11c7293c80d64fdc1",
+          "sha256": "b8dbb424cabca500bb6292cf1c368675ebae124babf47bc9b590da481d072911",
+          "sha1": "f6b9bde88f3a89722c25c86b7b3a96c740ec815c",
+          "md5": "aa041c37de4a494b0e4f9827257c265b"
+        }
+      ]
+    }
+  ]
+}

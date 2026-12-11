@@ -1,7 +1,7 @@
 # Yolla Voice SDK for Android
 
 Outgoing PSTN calls from your Android app through the Yolla voice platform, over SIP on WebSocket and WebRTC.
-Version 0.2.0. The iOS SDK is at [yolla-io/yolla-voice-ios](https://github.com/yolla-io/yolla-voice-ios).
+Version 0.3.0. The iOS SDK is at [yolla-io/yolla-voice-ios](https://github.com/yolla-io/yolla-voice-ios).
 
 The SDK may be used only under a commercial agreement with Yolla Calls; see [LICENSE](LICENSE). The example app in
 [`example/`](example/README.md) is under the MIT License.
@@ -24,7 +24,7 @@ and the SDK to your app module:
 
 ```kotlin
 dependencies {
-    implementation("io.yolla:yolla-voice-android:0.2.0")
+    implementation("io.yolla:yolla-voice-android:0.3.0")
 }
 ```
 
@@ -78,7 +78,8 @@ media relays to use, the SDK learns from the platform with that token.
   `Failed`.
 - **`connect`** returns at once and is safe from any thread. It throws `VoiceError` only when no call can start, and
   then `client.call` does not change: `call_in_progress` (the client's call has not ended), `invalid_token` (the token
-  cannot be read), `microphone_denied`. Otherwise `client.call` holds the new call in `Connecting` right away, and
+  cannot be read, or it names no caller number: `cli` is what the SDK sends as the SIP user), `microphone_denied`.
+  Otherwise `client.call` holds the new call in `Connecting` right away, and
   everything else (the platform request, signalling, media, the answer or the failure) comes in the flow; a set-up
   that fails ends the call as `Disconnected` with `endReason = Failed` and the error.
 - **The token is single-use.** Ask your backend for a new one before every call. An expired or already used token is
